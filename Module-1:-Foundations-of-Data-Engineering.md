@@ -10,7 +10,7 @@ EVE Online, a massive multiplayer online game, offers a rich dataset that reflec
 Real-time data processing involves the continuous input, processing, and output of data, so users can access or deliver updated information almost instantly. In the context of EVE Online, this could mean real-time tracking of market prices, player behavior, and other dynamic game metrics.
 
 ## Data Pipeline Visualization
-![Data Pipeline](sandbox:/mnt/data/image.png)
+![Data Pipeline]()
 *This diagram illustrates the typical stages of a data pipeline, an essential concept in data engineering.*
 
 ### Ingestion
